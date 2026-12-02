@@ -1,0 +1,20 @@
+[package]
+name = "pkg_maker"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+toml = "*"
+regex = "*"
+serde = {version = "*", features = ["derive"]}
+thiserror = "*"
+strum = "*"
+strum_macros = "*"
+tempfile = "*"
+
+tar = "*"
+zstd = "*"
+flate2 = "*"
+ar = "*"
+clap = { version = "*", features = ["derive"] }
+rpm = "*"
